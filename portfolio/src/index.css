@@ -1,0 +1,8 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6fa; color: #222; line-height: 1.6; }
+header { position: sticky; top: 0; background: #1a6fe0; color: white; padding: 12px; text-align: center; font-weight: bold; }
+main { max-width: 750px; margin: auto; padding: 16px; }
+section { background: white; padding: 20px 28px; margin-bottom: 16px; border-radius: 8px; }
+h2 { color: #1a6fe0; border-bottom: 1px solid #ddd; padding-bottom: 6px; margin-top: 0; }
+a { color: #1a6fe0; }
+.hero { text-align: center; }
+.hero img { width: 170px; height: 170px; object-fit: cover; border-radius: 50%; border: 4px solid #1a6fe0; }
